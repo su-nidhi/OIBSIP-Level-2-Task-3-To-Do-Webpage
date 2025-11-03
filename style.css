@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #1f2a38;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h2 {
+    margin-bottom: 15px;
+    margin-top: 15px;
+
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    width: 400px;
+    height: 45px;
+    align-items: center;
+    background: white;
+    border-radius: 20px;
+    margin-top: 5px;
+
+
+}
+
+.to-do {
+    background-color: #242f3c;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    width: 30%;
+    height: 500px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input {
+    border: none;
+    background: none;
+    margin-left: 15px;
+    outline: none;
+}
+
+button {
+    border: none;
+    background: none;
+    padding: 20px 43px 13px 33px;
+    border-radius: 21px;
+    background-color: black;
+    color: white;
+}
+
+ul li {
+    position: relative;
+    list-style: none;
+    user-select: none;
+    cursor: pointer;
+    font-size: 17px;
+    padding: 5px 230px 14px 34px;
+    position: relative;
+    color: white;
+}
+
+ul li::before {
+    content: '';
+    background-image: url(./image/unchecked.png);
+    background-size: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 28px;
+    height: 28px;
+}
+
+.to-do h1 {
+    padding: 5px;
+    color: white;
+}
+
+.checked {
+    text-decoration: line-through;
+}
+
+.checked::before {
+    background-image: url(./image/checked.png);
+}
+
+ul li span {
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 6px;
+    right: 0px;
+    color: white;
+}
+
+@media (max-width:1380px) {
+    .row {
+
+        width: 278px;
+        height: 45px;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+
+    .to-do {
+        width: 300px;
+    }
+
+    ul li {
+        width: 100px;
+    }
+}
+
+
+.heading {
+    display: flex;
+    width: 400px;
+    justify-content: space-between;
+    padding: 12px;
+    color: white;
+}
+
+.heading span {
+    font-size: 20px;
+    font-weight: 700;
+}
